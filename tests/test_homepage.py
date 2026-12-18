@@ -35,15 +35,27 @@ with sync_playwright() as p:
         missing = page.evaluate("()=>{const ids=new Set([...document.querySelectorAll('[id]')].map(e=>e.id));return [...document.querySelectorAll('a[href^=\"#\"]')].map(a=>a.getAttribute('href')).filter(h=>h.length>1&&!ids.has(h.slice(1)))}")
         check(f'{width} in-page anchors resolve', not missing, missing)
         if width == 390:
-            btn = page.locator('.menu-btn')
+            btn = page.locator('.menu-toggle')
             btn.click(); page.wait_for_timeout(300)
             check('390 menu opens', btn.get_attribute('aria-expanded') == 'true')
             page.keyboard.press('Escape'); page.wait_for_timeout(300)
             check('390 menu closes on Escape', btn.get_attribute('aria-expanded') == 'false')
-        if width == 1440 and page.locator('#plan').count():
-            page.locator('#plan .room[data-id="of"]').click()
-            page.locator('#rv-approve').click()
-            check('demo approves a room', '1 of 6' in page.locator('#progress').inner_text())
+        if width == 1440 and page.locator('[data-plan-demo]').count():
+            demo = page.locator('[data-plan-demo]')
+            if demo.locator('[data-act=scale]').count():
+                check('demo blocks quantities until scale is confirmed', 'not confirmed' in demo.locator('[data-out=qty]').inner_text().lower())
+                demo.locator('[data-act=scale]').click()
+            demo.locator('.room[data-id="of"]').click()
+            demo.locator('[data-act=approve]').click()
+            check('demo approves a room', '1 of 6' in demo.locator('[data-out=progress]').inner_text())
+        if width == 1440 and page.locator('.demo .rm').count():
+            page.locator('.demo .rm').nth(2).click()
+            check('R3QBOT card demo recalculates', page.locator('#ro-q').inner_text() == '14.08 m²')
+        if width == 1440 and page.locator('[data-twin]').count():
+            page.locator('[data-mode-btn=wellness]').first.click()
+            check('Homiejee card switches mode', page.locator('[data-twin]').first.get_attribute('data-mode') == 'wellness')
+        if width == 1440:
+            check('positioning statement present', 'R3QBOT transforms construction drawings into a connected, reviewable and auditable quantity knowledge base.' in page.inner_text('body'))
         page.close()
     ctx = browser.new_context(java_script_enabled=False)
     page = ctx.new_page(); page.goto(url)
