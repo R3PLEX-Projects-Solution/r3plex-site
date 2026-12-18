@@ -6,6 +6,25 @@
 <meta name="theme-color" content="#050805">
 <title>R3PLEX Projects Solution | Construction Technology &amp; R3QBOT</title>
 <meta name="description" content="R3PLEX Projects Solution is a Malaysia-based construction consultancy and technology venture developing R3QBOT, a drawing-first, reviewable and auditable quantity intelligence workspace.">
+<link rel="canonical" href="https://r3plex-projects-solution.github.io/r3plex-site/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:site_name" content="R3PLEX Projects Solution">
+<meta property="og:url" content="https://r3plex-projects-solution.github.io/r3plex-site/">
+<meta property="og:locale" content="en_MY">
+<meta property="og:image" content="https://r3plex-projects-solution.github.io/r3plex-site/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="R3PLEX Projects Solution: practical intelligence for the built environment">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="R3PLEX Projects Solution | Construction Technology &amp; R3QBOT">
+<meta name="twitter:description" content="Quantity surveying, construction technology and R3QBOT, an AI-assisted drawing intelligence and quantity take-off platform in MVP development.">
+<meta name="twitter:image" content="https://r3plex-projects-solution.github.io/r3plex-site/assets/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"R3PLEX Projects Solution","url":"https://r3plex-projects-solution.github.io/r3plex-site/","logo":"https://r3plex-projects-solution.github.io/r3plex-site/assets/img/r3plex-logo-192.webp","email":"ryanong.r3plex@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Penang","addressCountry":"MY"}}
+</script>
+<script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <meta property="og:title" content="R3PLEX Projects Solution | Construction Technology &amp; R3QBOT">
 <meta property="og:description" content="Building practical intelligence for construction. Explore R3QBOT, the R3PLEX flagship product for reviewable and auditable quantity take-off.">
@@ -45,7 +64,7 @@ button{font:inherit}
 
 /* ===== Official logo — original file, transparent margins clipped by CSS only (asset unaltered) ===== */
 .logo{--h:58px;display:block;position:relative;overflow:hidden;height:var(--h);width:calc(var(--h)*1125/723);flex:0 0 auto}
-.logo img{position:absolute;max-width:none;height:calc(var(--h)*1087/723);width:auto;left:calc(var(--h)*-161/723);top:calc(var(--h)*-136/723)}
+.logo img{display:block;width:100%;height:100%;object-fit:contain}
 
 
 /* ===== Typography helpers ===== */
@@ -297,7 +316,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 .contact-card{position:relative;padding:26px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid var(--line);backdrop-filter:blur(6px)}
 .contact-card .lbl{font:600 .68rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin:18px 0 6px}
 .contact-card .lbl:first-child{margin-top:0}
-.contact-card a{color:var(--g);font-weight:600;text-decoration:none;word-break:break-all}
+.contact-card a{display:inline-block;padding:3px 0;color:var(--g);font-weight:600;text-decoration:none;word-break:break-all}
 .contact-card div{color:#d6ddd5}
 
 /* ===== Footer ===== */
@@ -307,8 +326,8 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 .f-brand .logo{--h:74px;margin-bottom:18px}
 .f-brand p{color:var(--muted);font-size:.9rem;max-width:320px;margin:0}
 .f-col h3{font:600 .74rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:6px 0 18px}
-.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.f-col a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
+.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.f-col a{display:inline-flex;align-items:center;min-height:32px;color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
 .f-col a:hover{color:var(--g)}
 .f-col .soon{color:var(--muted-2);font-size:.9rem}
 .f-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0 96px;border-top:1px solid var(--line);color:var(--muted-2);font-size:.8rem}
@@ -317,8 +336,8 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 .hero-grid>*,.about-grid>*,.flagship>*,.panel>*,.cta>*{min-width:0}
 .mini p{padding-right:52px}
 /* ===== Reveal ===== */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 
 /* ===== Responsive ===== */
@@ -343,7 +362,8 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
   .menu-btn{display:grid}
   .nav-cta.desktop{display:none}
   .nav-links{position:fixed;inset:84px 0 0 0;flex-direction:column;align-items:stretch;gap:2px;padding:18px 24px 40px;background:rgba(5,7,5,.98);backdrop-filter:blur(16px);overflow-y:auto;transform:translateX(100%);transition:transform .35s var(--ease);margin:0}
-  .nav-links.open{transform:none}
+  .nav-links:not(.open){visibility:hidden;transition:transform .35s var(--ease),visibility 0s .35s}
+  .nav-links.open{transform:none;visibility:visible}
   .nav-links>li>a,.nav-links>li>button{width:100%;justify-content:space-between;padding:16px 6px;font-size:1.05rem;border-bottom:1px solid var(--line);border-radius:0}
   .nav-links>li>a::after,.nav-links>li>button::after{display:none}
   .mega{position:static;transform:none;width:auto;grid-template-columns:1fr;opacity:1;visibility:visible;display:none;margin:8px 0 12px;box-shadow:none}
@@ -382,7 +402,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+  .js .reveal{opacity:1;transform:none}
   .wire .draw{stroke-dashoffset:0}
   .wire .scan{display:none}
   .flow .flow-line i{transform:scaleX(1)}
@@ -418,7 +438,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 <header class="site-header" id="top">
   <div class="container nav">
     <a class="brand" href="#home" aria-label="R3PLEX Projects Solution — home">
-      <span class="logo"><img src="neon-r3plex-logo.png" alt="R3PLEX Projects Solution" width="1447" height="1087"></span>
+      <span class="logo"><img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" alt="R3PLEX Projects Solution" width="149" height="96"></span>
     </a>
 
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
@@ -770,7 +790,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;marg
 <footer class="footer">
   <div class="container f-grid">
     <div class="f-brand">
-      <span class="logo"><img src="neon-r3plex-logo.png" alt="R3PLEX Projects Solution" width="1447" height="1087" loading="lazy"></span>
+      <span class="logo"><img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" alt="R3PLEX Projects Solution" width="149" height="96" loading="lazy"></span>
       <p>Construction technology built around professional control.</p>
     </div>
     <div class="f-col"><h3>Company</h3><ul><li><a href="#about">About</a></li><li><a href="#capabilities">Capabilities</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
