@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R3PLEX Projects Solution | Construction and spatial intelligence</title>
-<meta name="description" content="R3PLEX Projects Solution is a Malaysia-based construction and spatial intelligence technology venture. Products: R3QBOT for auditable quantity take-off and Homiejee for residential spatial intelligence.">
+<meta name="description" content="R3PLEX Projects Solution is a Malaysia-based construction and spatial intelligence technology venture. Products: R3QBOT for auditable quantity take-off and Homiejee 合米居, a residential smart-living platform in development.">
 <meta name="theme-color" content="#050705">
 <meta property="og:type" content="website">
 <meta property="og:title" content="R3PLEX Projects Solution | Construction and spatial intelligence">
@@ -28,241 +28,168 @@
 {"@context":"https://schema.org","@type":"Organization","name":"R3PLEX Projects Solution","url":"https://r3plex-projects-solution.github.io/r3plex-site/","logo":"https://r3plex-projects-solution.github.io/r3plex-site/assets/img/r3plex-logo-192.webp","email":"ryanong.r3plex@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Penang","addressCountry":"MY"}}
 </script>
 <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/r3-core.css">
-<script>document.documentElement.classList.add('js')</script>
-<style>
-/* R3PLEX theme — uses core defaults (dark + neon green) */
-.hero{position:relative;overflow:hidden;padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px)}
-.hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:780px;height:780px;background:radial-gradient(closest-side,rgba(107,249,5,.13),transparent 70%);pointer-events:none}
-.hero-grid{display:grid;gap:var(--s7);align-items:center}
-@media (min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr}}
-.hero h1 span{color:var(--accent)}
-.hero .lead{margin:var(--s5) 0 var(--s6)}
-.hero-art{max-width:460px;justify-self:center;width:100%}
-.hero-art svg{width:100%;height:auto}
-.principles{border-block:1px solid var(--line)}
-.principles ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr}
-@media (min-width:600px){.principles ol{grid-template-columns:1fr 1fr}}
-@media (min-width:1100px){.principles ol{grid-template-columns:repeat(4,1fr)}}
-.principles li{padding:var(--s5) var(--s4);display:grid;gap:6px;border-bottom:1px solid var(--line)}
-@media (min-width:1100px){.principles li{border-bottom:0;border-right:1px solid var(--line)}.principles li:last-child{border-right:0}}
-.principles b{font:600 1rem/1.3 var(--f-display)}
-.principles span{color:var(--muted);font-size:.9375rem}
-.principles i{font:500 var(--t-mono)/1 var(--f-mono);font-style:normal;color:var(--accent)}
-.prod-r3qbot{background:linear-gradient(180deg,var(--surface),var(--bg))}
-.prod-r3qbot blockquote{margin:0;font:500 clamp(1.15rem,2vw,1.45rem)/1.35 var(--f-display);letter-spacing:-.01em;color:var(--text);max-width:34ch}
-.prod-hj{background:#f4f7f5;color:#142536;border-color:#dbe5df}
-.prod-hj p,.prod-hj .muted{color:#44586b}
-.prod-hj .badge{color:#0b7a68;border-color:#9fcfc2}
-.prod-hj a.textlink{color:#0b7a68}
-.textlink{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;text-decoration:none;color:var(--accent-ink);margin-top:auto}
-.textlink:hover{text-decoration:underline;text-underline-offset:4px}
-.shot{border-radius:12px;border:1px solid var(--line);overflow:hidden;margin-top:var(--s2)}
-.two{display:grid;gap:var(--s7)}
-@media (min-width:900px){.two{grid-template-columns:1fr 1fr}}
-.statement{display:grid;gap:var(--s3);padding:var(--s5) 0;border-top:1px solid var(--line)}
-.statement p{font:500 clamp(1.15rem,2vw,1.4rem)/1.4 var(--f-display);letter-spacing:-.01em}
-.founder{display:grid;gap:var(--s5);grid-template-columns:1fr}
-@media (min-width:900px){.founder{grid-template-columns:auto 1fr;align-items:start}}
-.mono-tag{font:500 var(--t-mono)/1.4 var(--f-mono);color:var(--muted)}
-.soon-note{margin-top:auto;font-weight:600;color:#44586b;min-height:44px;display:flex;align-items:center}
-.site-footer .soon{display:flex;align-items:center;gap:6px;min-height:36px;color:var(--muted)}
-.stage-card{border:1px solid var(--line);border-radius:var(--r-card);background:var(--bg);padding:var(--s6);display:grid;gap:var(--s4)}
-.two>*{min-width:0}
-.track{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
-@media (max-width:420px){.track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s3)}}
-.track li{font:500 var(--t-mono)/1.2 var(--f-mono);color:var(--muted);border-top:3px solid var(--line);padding-top:var(--s2)}
-.track li.done{color:var(--text);border-top-color:var(--accent)}
-.track li.now{color:var(--accent);border-top-color:var(--accent)}
-</style>
+<link rel="stylesheet" href="assets/css/eco.css">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.4 3.6-5.5 7-5.5 1.2 0 2.3.3 3.3.8M15 19l2 2 4-4"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+</svg>
+<header class="eco-bar">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="R3PLEX Projects Solution — home">
-      <img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" width="62" height="40" alt="R3PLEX Projects Solution">
-    </a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
-    <nav class="nav" id="site-nav" aria-label="Primary">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#research">Technology</a></li>
-        <li><a href="#partner">Partnerships</a></li>
-      </ul>
-      <a class="btn btn-primary" href="#contact">Contact</a>
-    </nav>
+    <a class="eco-brand" href="#main" aria-label="R3PLEX Projects Solution home"><img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" width="56" height="36" alt=""></a>
+    <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <ul class="nav-list" id="nav" role="list"><li><a href="#products">Products</a></li><li><a href="#approach">Approach</a></li><li><a href="#research">Research</a></li><li><a class="btn btn-primary btn-sm" href="#partner">Contact us</a></li></ul>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Construction · Spatial intelligence · Malaysia</p>
-        <h1 id="hero-title" style="margin-top:var(--s4)">Practical intelligence for the <span>built environment.</span></h1>
-        <p class="lead">R3PLEX Projects Solution builds tools that turn construction drawings and living spaces into structured, reviewable information, with professional judgement kept in control.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#products">Explore products
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn btn-secondary" href="#partner">Partner with us</a>
+  <section class="hero dark" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <h1 id="h1">Intelligence for the built environment, checked by people who build it.</h1>
+          <p class="lead">A Malaysian construction and spatial intelligence venture, founded by a practising quantity surveyor. We build software that reads drawings and homes, and leaves every decision with a professional.</p>
+          <div class="actions"><a class="btn btn-primary" href="#products">See our products</a><a class="btn btn-ghost" href="#partner">Talk to us</a></div>
         </div>
+        <svg class="iso" data-draw viewBox="41 -175 744 647" role="img" aria-labelledby="iso-t"><title id="iso-t">Illustrative structural frame, five storeys, with level 2 floor plate highlighted as measured</title><g class="gndg"><path class="gnd" d="M380.0 44.0 L50.9 234.0"/><path class="gnd" d="M412.9 63.0 L83.8 253.0"/><path class="gnd" d="M445.8 82.0 L116.7 272.0"/><path class="gnd" d="M478.7 101.0 L149.6 291.0"/><path class="gnd" d="M511.6 120.0 L182.5 310.0"/><path class="gnd" d="M544.5 139.0 L215.5 329.0"/><path class="gnd" d="M577.5 158.0 L248.4 348.0"/><path class="gnd" d="M610.4 177.0 L281.3 367.0"/><path class="gnd" d="M643.3 196.0 L314.2 386.0"/><path class="gnd" d="M676.2 215.0 L347.1 405.0"/><path class="gnd" d="M709.1 234.0 L380.0 424.0"/><path class="gnd" d="M742.0 253.0 L412.9 443.0"/><path class="gnd" d="M774.9 272.0 L445.8 462.0"/><path class="gnd" d="M380.0 44.0 L774.9 272.0"/><path class="gnd" d="M347.1 63.0 L742.0 291.0"/><path class="gnd" d="M314.2 82.0 L709.1 310.0"/><path class="gnd" d="M281.3 101.0 L676.2 329.0"/><path class="gnd" d="M248.4 120.0 L643.3 348.0"/><path class="gnd" d="M215.5 139.0 L610.4 367.0"/><path class="gnd" d="M182.5 158.0 L577.5 386.0"/><path class="gnd" d="M149.6 177.0 L544.5 405.0"/><path class="gnd" d="M116.7 196.0 L511.6 424.0"/><path class="gnd" d="M83.8 215.0 L478.7 443.0"/><path class="gnd" d="M50.9 234.0 L445.8 462.0"/></g><g><path class="col" d="M380.0 120.0 L380.0 -89.0"/><path class="col" d="M314.2 158.0 L314.2 -51.0"/><path class="col" d="M248.4 196.0 L248.4 -13.0"/><path class="col" d="M182.5 234.0 L182.5 25.0"/><path class="col" d="M445.8 158.0 L445.8 -51.0"/><path class="col" d="M380.0 196.0 L380.0 -13.0"/><path class="col" d="M314.2 234.0 L314.2 25.0"/><path class="col" d="M248.4 272.0 L248.4 63.0"/><path class="col" d="M511.6 196.0 L511.6 -13.0"/><path class="col" d="M445.8 234.0 L445.8 25.0"/><path class="col" d="M380.0 272.0 L380.0 63.0"/><path class="col" d="M314.2 310.0 L314.2 101.0"/><path class="col" d="M577.5 234.0 L577.5 25.0"/><path class="col" d="M511.6 272.0 L511.6 63.0"/><path class="col" d="M445.8 310.0 L445.8 101.0"/><path class="col" d="M380.0 348.0 L380.0 139.0"/><path class="col" d="M643.3 272.0 L643.3 63.0"/><path class="col" d="M577.5 310.0 L577.5 101.0"/><path class="col" d="M511.6 348.0 L511.6 139.0"/><path class="col" d="M445.8 386.0 L445.8 177.0"/><path class="slab" d="M380.0 120.0 L643.3 272.0 L445.8 386.0 L182.5 234.0 Z" style="--i:0"/><path class="slab" d="M380.0 78.2 L643.3 230.2 L445.8 344.2 L182.5 192.2 Z" style="--i:1"/><path class="slab hi" d="M380.0 36.4 L643.3 188.4 L445.8 302.4 L182.5 150.4 Z" style="--i:2"/><path class="slab" d="M380.0 -5.4 L643.3 146.6 L445.8 260.6 L182.5 108.6 Z" style="--i:3"/><path class="slab" d="M380.0 -47.2 L643.3 104.8 L445.8 218.8 L182.5 66.8 Z" style="--i:4"/><path class="slab" d="M380.0 -89.0 L643.3 63.0 L445.8 177.0 L182.5 25.0 Z" style="--i:5"/><path class="beam" d="M380.0 78.2 L182.5 192.2"/><path class="beam" d="M445.8 116.2 L248.4 230.2"/><path class="beam" d="M511.6 154.2 L314.2 268.2"/><path class="beam" d="M577.5 192.2 L380.0 306.2"/><path class="beam" d="M643.3 230.2 L445.8 344.2"/><path class="beam" d="M380.0 78.2 L643.3 230.2"/><path class="beam" d="M314.2 116.2 L577.5 268.2"/><path class="beam" d="M248.4 154.2 L511.6 306.2"/><path class="beam" d="M182.5 192.2 L445.8 344.2"/><path class="beam" d="M380.0 36.4 L182.5 150.4"/><path class="beam" d="M445.8 74.4 L248.4 188.4"/><path class="beam" d="M511.6 112.4 L314.2 226.4"/><path class="beam" d="M577.5 150.4 L380.0 264.4"/><path class="beam" d="M643.3 188.4 L445.8 302.4"/><path class="beam" d="M380.0 36.4 L643.3 188.4"/><path class="beam" d="M314.2 74.4 L577.5 226.4"/><path class="beam" d="M248.4 112.4 L511.6 264.4"/><path class="beam" d="M182.5 150.4 L445.8 302.4"/><path class="beam" d="M380.0 -5.4 L182.5 108.6"/><path class="beam" d="M445.8 32.6 L248.4 146.6"/><path class="beam" d="M511.6 70.6 L314.2 184.6"/><path class="beam" d="M577.5 108.6 L380.0 222.6"/><path class="beam" d="M643.3 146.6 L445.8 260.6"/><path class="beam" d="M380.0 -5.4 L643.3 146.6"/><path class="beam" d="M314.2 32.6 L577.5 184.6"/><path class="beam" d="M248.4 70.6 L511.6 222.6"/><path class="beam" d="M182.5 108.6 L445.8 260.6"/><path class="beam" d="M380.0 -47.2 L182.5 66.8"/><path class="beam" d="M445.8 -9.2 L248.4 104.8"/><path class="beam" d="M511.6 28.8 L314.2 142.8"/><path class="beam" d="M577.5 66.8 L380.0 180.8"/><path class="beam" d="M643.3 104.8 L445.8 218.8"/><path class="beam" d="M380.0 -47.2 L643.3 104.8"/><path class="beam" d="M314.2 -9.2 L577.5 142.8"/><path class="beam" d="M248.4 28.8 L511.6 180.8"/><path class="beam" d="M182.5 66.8 L445.8 218.8"/><path class="beam" d="M380.0 -89.0 L182.5 25.0"/><path class="beam" d="M445.8 -51.0 L248.4 63.0"/><path class="beam" d="M511.6 -13.0 L314.2 101.0"/><path class="beam" d="M577.5 25.0 L380.0 139.0"/><path class="beam" d="M643.3 63.0 L445.8 177.0"/><path class="beam" d="M380.0 -89.0 L643.3 63.0"/><path class="beam" d="M314.2 -51.0 L577.5 101.0"/><path class="beam" d="M248.4 -13.0 L511.6 139.0"/><path class="beam" d="M182.5 25.0 L445.8 177.0"/></g><text class="iso-l" x="559" y="245">Level 2 · measured</text></svg>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 460 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <g stroke="rgba(244,247,243,.16)" stroke-width="1">
-            <path d="M40 250 230 140 420 250 230 360Z"/><path d="M40 200 230 90 420 200 230 310Z"/><path d="M40 150 230 40 420 150 230 260Z"/>
-            <path d="M40 150v100M230 260v100M420 150v100M230 40v50"/>
-            <path d="M135 95v215M325 95v215" stroke-dasharray="3 6"/>
-          </g>
-          <path d="M40 200 230 90 420 200 230 310Z" fill="rgba(107,249,5,.10)" stroke="#6bf905" stroke-width="1.5"/>
-          <g fill="#050705" stroke="#6bf905" stroke-width="1.5"><circle cx="40" cy="200" r="4"/><circle cx="230" cy="90" r="4"/><circle cx="420" cy="200" r="4"/><circle cx="230" cy="310" r="4"/></g>
-          <g font-family="JetBrains Mono,monospace" font-size="11" fill="#a3ada2" stroke="none">
-            <text x="248" y="84">LEVEL 2 · REVIEWED</text><text x="252" y="330">GEOMETRY → QUANTITY</text>
-          </g>
-        </svg>
-      </div>
+      <dl class="tblock" aria-label="Company details">
+        <div><dt>Company</dt><dd>R3PLEX Projects Solution</dd></div>
+        <div><dt>Registration</dt><dd>AS0483025-P</dd></div>
+        <div><dt>Base</dt><dd>Penang, Malaysia</dd></div>
+        <div><dt>Products</dt><dd>R3QBOT in MVP development. Homiejee 合米居 in development, prototype stage.</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="principles" aria-label="How R3PLEX builds">
+  <section class="block light" id="products" aria-labelledby="p-h">
     <div class="wrap">
-      <ol>
-        <li><i>01</i><b>AI assists</b><span>Interpretation is a suggestion, never a result.</span></li>
-        <li><i>02</i><b>Deterministic calculation</b><span>Numbers come from confirmed geometry and explicit rules.</span></li>
-        <li><i>03</i><b>Professionals decide</b><span>Review and approval stay with the responsible person.</span></li>
-        <li><i>04</i><b>Auditable by design</b><span>Sources, decisions and revisions are kept.</span></li>
+      <div class="intro"><h2 class="h2" id="p-h">Two products. One way of working.</h2><p>R3QBOT reads construction drawings. Homiejee reads homes. Both follow the same method, and each shows its real stage, so nothing is presented as launched before it is.</p></div>
+      <p class="method" aria-label="Method shared by both products"><span><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>AI suggests</span><span><svg class="ico" aria-hidden="true"><use href="#i-calc"/></svg>Rules calculate</span><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>People approve</span></p>
+      <div class="pair">
+        <article class="pc" aria-labelledby="q-h">
+          <div class="pc-stage st-q">
+            <div class="demo">
+              <svg viewBox="0 0 300 180" role="group" aria-label="Sample plan. Select a room to see its quantity.">
+                <rect class="rm" x="10" y="10" width="100" height="78" tabindex="0" role="button" aria-pressed="false" data-r="Room 01|4.000|3.100" aria-label="Room 01, 4.000 by 3.100 m"/>
+                <rect class="rm" x="110" y="10" width="125" height="93" tabindex="0" role="button" aria-pressed="true" data-r="Room 02|5.000|3.730" aria-label="Room 02, 5.000 by 3.730 m"/>
+                <rect class="rm" x="235" y="10" width="55" height="160" tabindex="0" role="button" aria-pressed="false" data-r="Office|2.200|6.400" aria-label="Office, 2.200 by 6.400 m"/>
+                <rect class="rm" x="10" y="88" width="100" height="82" tabindex="0" role="button" aria-pressed="false" data-r="Store|4.000|3.280" aria-label="Store, 4.000 by 3.280 m"/>
+                <rect class="rm" x="110" y="103" width="125" height="67" tabindex="0" role="button" aria-pressed="false" data-r="Meeting|5.000|2.680" aria-label="Meeting, 5.000 by 2.680 m"/>
+                <path class="wall" d="M10 10H290V170H10Z M110 10V170 M235 10V170 M10 88H110 M110 103H235"/>
+                <text x="18" y="26">Room 01</text><text x="118" y="26">Room 02</text><text x="241" y="26">Office</text><text x="18" y="104">Store</text><text x="118" y="119">Meeting</text>
+              </svg>
+              <div class="readout" aria-live="polite"><b id="ro-q" class="num">18.65 m²</b><span id="ro-n">Room 02</span><span class="mono" id="ro-c">5.000 × 3.730 m</span><p class="ok" id="ro-s">Calculated by rule, awaiting QS approval</p></div>
+            </div>
+            <p class="stage-note">Sample plan. Select a room.</p>
+          </div>
+          <div class="pc-body">
+            <div class="pc-head"><h3 id="q-h">R3QBOT</h3><span class="chip live">MVP in development</span></div>
+            <p class="pc-role">Engineering intelligence for quantity surveyors</p>
+            <blockquote>R3QBOT transforms construction drawings into a connected, reviewable and auditable quantity knowledge base.</blockquote>
+            <a class="pc-link" href="https://r3plex-projects-solution.github.io/r3qbot-site/">Visit the R3QBOT site<svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article class="pc" aria-labelledby="h-h">
+          <div class="pc-stage st-h" data-twin data-mode="energy"
+            data-say-energy="Your bedroom aircon ran longer this month than last."
+            data-say-contractors="The bathroom is 2.0 by 2.6 metres. I can share that with a contractor you choose."
+            data-say-wellness="The living room gets strong afternoon sun from the west.">
+            <div class="modes" role="group" aria-label="Show the home for"><button data-mode-btn="energy" aria-pressed="true">Energy</button><button data-mode-btn="contractors" aria-pressed="false">Contractors</button><button data-mode-btn="wellness" aria-pressed="false">Wellness</button></div>
+            <div class="mini">
+              <img src="assets/img/twin-fictional.webp" width="1446" height="1130" loading="lazy" alt="Illustration of a fictional apartment as a 3D digital twin">
+              <button class="hs" style="left:24%;top:40%" data-in="energy" data-say="Living room aircon has the highest share of this month's sample bill.">Living aircon</button>
+              <button class="hs" style="left:42%;top:24%" data-in="energy" data-say="Bedroom 1 aircon ran 22 nights this month in the sample data.">Bedroom 1</button>
+              <button class="hs" style="left:72%;top:52%" data-in="contractors" data-say="Bathroom, 2.0 by 2.6 metres, ready to share for a quote.">Bathroom</button>
+              <button class="hs" style="left:60%;top:74%" data-in="contractors" data-say="Kitchen counter is 3.8 metres long.">Kitchen</button>
+              <button class="hs" style="left:32%;top:58%" data-in="wellness" data-say="Afternoon sun reaches deep into the living room.">Daylight</button>
+              <button class="hs" style="left:62%;top:36%" data-in="wellness" data-say="Cross-ventilation is possible between bedroom 2 and the kitchen.">Airflow</button>
+            </div>
+            <p class="stage-note">Prototype preview with a fictional home and sample data.</p>
+            <div class="say"><p data-bubble aria-live="polite">Your bedroom aircon ran longer this month than last.</p></div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-head"><h3 id="h-h">Homiejee 合米居</h3><span class="chip wait">In development</span></div>
+            <p class="pc-role">Residential smart-living platform, built on a digital twin of the home</p>
+            <p>Planned around energy, trusted contractors and healthier spaces, worked out from a home’s own measurements, with Ah Beng as a guide. Features shown here are prototypes and are not yet available.</p>
+            <span class="pc-soon">Website in preparation</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="svc"><h3>QS services</h3><p>Bills of quantities, measurement and cost support for selected projects, delivered with the same evidence-first discipline as our software.</p><a class="btn btn-ghost" href="#partner">Ask about services</a></div>
+
+      <section class="tools" aria-labelledby="k-h">
+        <div><h3 id="k-h">Tools we use every day</h3><p class="note">Internal tools from our own QS work, with client names masked. Not offered for sale.</p>
+          <div role="tablist" aria-label="In-house tools">
+            <button role="tab" id="tb1" aria-controls="tp1" aria-selected="true">Project register<span>Portfolio records and package sums</span></button>
+            <button role="tab" id="tb2" aria-controls="tp2" aria-selected="false" tabindex="-1">Preliminaries library<span>Standardised items and estimator</span></button>
+            <button role="tab" id="tb3" aria-controls="tp3" aria-selected="false" tabindex="-1">BQ trades and unit rates<span>Work sections and rate coverage</span></button>
+            <button role="tab" id="tb4" aria-controls="tp4" aria-selected="false" tabindex="-1">3D structural model<span>Concrete and formwork quantities</span></button>
+            <button role="tab" id="tb5" aria-controls="tp5" aria-selected="false" tabindex="-1">Earthwork take-off<span>Cut, fill and material balance</span></button>
+          </div>
+        </div>
+        <div>
+          <div role="tabpanel" id="tp1" aria-labelledby="tb1"><figure><img src="assets/img/shot-register.webp" width="1600" height="1000" loading="lazy" alt="Project Register overview screen"><figcaption>Actual screen, company names masked.</figcaption></figure></div>
+          <div role="tabpanel" id="tp2" aria-labelledby="tb2" hidden><figure><img src="assets/img/shot-prelims.webp" width="1600" height="1000" loading="lazy" alt="Preliminaries library overview screen"><figcaption>Actual screen, company names masked.</figcaption></figure></div>
+          <div role="tabpanel" id="tp3" aria-labelledby="tb3" hidden><figure><img src="assets/img/shot-bq.webp" width="1600" height="1000" loading="lazy" alt="BQ trades and unit rates screen"><figcaption>Actual screen, company names masked.</figcaption></figure></div>
+          <div role="tabpanel" id="tp4" aria-labelledby="tb4" hidden><figure><img src="assets/img/shot-model3d.webp" width="1600" height="1000" loading="lazy" alt="3D structural model viewer"><figcaption>Actual screen.</figcaption></figure></div>
+          <div role="tabpanel" id="tp5" aria-labelledby="tb5" hidden><figure><img src="assets/img/shot-earth.webp" width="1600" height="1000" loading="lazy" alt="3D earthwork viewer"><figcaption>Actual screen.</figcaption></figure></div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="block light" id="approach" aria-labelledby="a-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="intro"><h2 class="h2" id="a-h">How we build.</h2><p>Written the way a specification is written, because that is how we expect our software to be judged.</p></div>
+      <table class="spec"><caption class="sr-only">R3PLEX product principles</caption><tbody>
+        <tr><th scope="row">1.1</th><td>AI assists</td><td>Interpretation is a suggestion. It never becomes a quantity or a recommendation on its own.</td></tr>
+        <tr><th scope="row">1.2</th><td>Rules calculate</td><td>Numbers come from confirmed geometry and explicit rules, so the same input always gives the same result.</td></tr>
+        <tr><th scope="row">1.3</th><td>Professionals decide</td><td>Review and approval stay with the responsible quantity surveyor, contractor or homeowner.</td></tr>
+        <tr><th scope="row">1.4</th><td>Evidence is kept</td><td>Sources, revisions and decisions are recorded so any result can be checked later.</td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <section class="block light" id="research" aria-labelledby="r-h" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="h2" id="r-h">Research, in the order we will prove it.</h2>
+      <ol class="road" role="list">
+        <li class="now"><i>Now</i><b>Drawing intelligence</b><p>Floor area from construction PDFs, with scale confirmed and every region reviewed.</p></li>
+        <li><i>Next, after validation</i><b>Spatial capture</b><p>Room-scale capture with iPhone LiDAR as the base for residential digital twins.</p></li>
+        <li><i>Later, research</i><b>Model-based quantities</b><p>IFC and BIM models as a quantity source, linked to cost knowledge.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="section" id="products" aria-labelledby="products-title">
+  <section class="block dark partner" id="partner" aria-labelledby="c-h">
     <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Products</p>
-        <h2 id="products-title">Two products. One discipline: evidence before claims.</h2>
-        <p class="lead">Each product carries its own status. Nothing here is described as launched until it is.</p>
-      </div>
-      <div class="bento">
-        <article class="card span-8 prod-r3qbot reveal">
-          <div class="top"><span class="eyebrow">R3QBOT</span><span class="badge badge-mvp">MVP in development</span></div>
-          <blockquote>“R3QBOT transforms construction drawings into a connected, reviewable and auditable quantity knowledge base.”</blockquote>
-          <p>Drawing-first quantity take-off for quantity surveyors and estimators. Phase 1 covers floor area, from PDF upload to professionally approved export.</p>
-          <a class="textlink" href="https://r3plex-projects-solution.github.io/r3qbot-site/">Visit R3QBOT <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        </article>
-        <article class="card span-4 prod-hj reveal">
-          <div class="top"><span class="eyebrow" style="color:#0b7a68">Homiejee 合米居</span><span class="badge">Prototype</span></div>
-          <h3>Residential smart-living and spatial intelligence.</h3>
-          <p>Energy, home services and spatial wellness, built on a digital twin of the home. In early research and prototyping.</p>
-          <p class="soon-note">Website in preparation</p>
-        </article>
-        <article class="card span-6 reveal">
-          <div class="top"><span class="eyebrow">R3PLEX QS Toolkit</span><span class="badge badge-internal">Internal tools</span></div>
-          <h3>Working tools from day-to-day QS practice.</h3>
-          <p>Project register, preliminaries library, BQ trades and unit rates, 3D structural and earthwork quantities. Used in-house and shown as evidence of capability, not offered for sale.</p>
-          <div class="shot"><img src="assets/products/shot-register.webp" width="1600" height="1000" loading="lazy" alt="Project Register overview screen with company names masked"></div>
-        </article>
-        <article class="card span-6 reveal">
-          <div class="top"><span class="eyebrow">Professional services</span><span class="badge">Services</span></div>
-          <h3>Quantity surveying support, informed by our own tools.</h3>
-          <p>BQ preparation, measurement and cost support for selected projects.</p>
-          <ul class="ticks"><li>Bills of quantities and measurement</li><li>Cost and procurement support</li><li>Structured digital deliverables</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about" aria-labelledby="about-title" style="background:var(--surface);border-block:1px solid var(--line)">
-    <div class="wrap two">
-      <div class="reveal">
-        <p class="eyebrow">About R3PLEX</p>
-        <h2 id="about-title" style="margin-top:var(--s4)">Built by a practising quantity surveyor.</h2>
-        <p class="lead" style="margin-top:var(--s5)">R3PLEX Projects Solution is based in Penang, Malaysia. It turns construction-domain knowledge into software that professionals can check, correct and sign off.</p>
-      </div>
-      <div class="reveal">
-        <aside class="stage-card" aria-labelledby="stage-title">
-          <span class="eyebrow">Current product stage · R3QBOT</span>
-          <h3 id="stage-title">In-house prototype in active MVP development</h3>
-          <p class="muted">R3PLEX separates prototype, MVP, pilot and production status. R3QBOT is not presented as production-ready or as an autonomous quantity authority.</p>
-          <ol class="track" aria-label="R3QBOT product stages: Foundation complete, MVP current, Pilot and Production upcoming">
-            <li class="done">Foundation</li><li class="now" aria-current="step">MVP</li><li>Pilot</li><li>Production</li>
-          </ol>
-          <!-- Vision, mission and founder profile: pending founder decisions D5 and D12 -->
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="research" aria-labelledby="research-title">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Technology and research</p>
-        <h2 id="research-title">Where the work is heading.</h2>
-        <p class="lead">Research directions, not product promises. Each one has to pass its own validation gate before it becomes a feature.</p>
-      </div>
-      <div class="bento">
-        <article class="card span-4 reveal">
-          <div class="top"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg></div><span class="badge badge-mvp">In MVP</span></div>
-          <h3>Drawing intelligence</h3>
-          <p>Reading construction PDFs into measurable geometry, with scale confirmed and every region reviewed.</p>
-        </article>
-        <article class="card span-4 reveal">
-          <div class="top"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 10 12 4l9 6v10H3zM9 20v-6h6v6"/></svg></div><span class="badge badge-proto">Prototype</span></div>
-          <h3>Spatial capture</h3>
-          <p>Room-scale capture with iPhone LiDAR and RoomPlan as the base for residential digital twins.</p>
-        </article>
-        <article class="card span-4 reveal">
-          <div class="top"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5zM3 13l9 5 9-5M3 18l9 5 9-5"/></svg></div><span class="badge badge-research">Research</span></div>
-          <h3>Model-based quantities</h3>
-          <p>IFC and BIM models as a future quantity source alongside 2D drawings, and links to cost knowledge.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="partner" aria-labelledby="partner-title" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta reveal" id="contact">
-        <div style="display:grid;gap:var(--s4)">
-          <p class="eyebrow">Partnerships and investment</p>
-          <h2 id="partner-title">Work with R3PLEX.</h2>
-          <p class="lead">We are open to pilot partners with real drawing workflows, QS practices, contractors, academic collaborators and strategic investors.</p>
-        </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="mailto:ryanong.r3plex@gmail.com?subject=R3PLEX%20Partnership%20Enquiry">Start a conversation</a>
-          <a class="btn btn-secondary" href="mailto:ryanong.r3plex@gmail.com?subject=R3QBOT%20Pilot%20Enquiry">Request an R3QBOT pilot</a>
-        </div>
-      </div>
+      <h2 class="h2" id="c-h">Pilots, partnerships and investment.</h2>
+      <div><p>We work with quantity surveying practices, contractors, academic collaborators and strategic investors who want to test practical construction technology on real projects.</p><a class="mail" href="mailto:ryanong.r3plex@gmail.com?subject=R3PLEX%20enquiry">ryanong.r3plex@gmail.com</a></div>
     </div>
   </section>
 </main>
-
-<footer class="site-footer">
+<footer class="eco-foot">
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="about" style="display:grid;gap:var(--s3);align-content:start">
-        <img src="assets/img/r3plex-logo-96.webp" width="62" height="40" alt="R3PLEX Projects Solution" loading="lazy">
-        <p class="muted" style="max-width:34ch">Construction and spatial intelligence, built around professional control.</p>
-      </div>
-      <div><h2>Ecosystem</h2><ul>
-        <li><a href="#top" aria-current="page">R3PLEX Projects Solution</a></li>
-        <li><a href="https://r3plex-projects-solution.github.io/r3qbot-site/">R3QBOT <span class="tag">MVP</span></a></li>
-        <li><span class="soon">Homiejee 合米居 <span class="tag">Prototype · site in preparation</span></span></li>
-      </ul></div>
-      <div><h2>Company</h2><ul>
-        <li><a href="#about">About</a></li><li><a href="#research">Technology</a></li><li><a href="#partner">Partnerships</a></li>
-      </ul></div>
-      <div><h2>Contact</h2><ul>
-        <li><a href="mailto:ryanong.r3plex@gmail.com">ryanong.r3plex@gmail.com</a></li>
-      </ul><p class="muted" style="margin-top:var(--s2)">Penang, Malaysia</p></div>
-    </div>
-    <div class="legal"><span>© 2026 R3PLEX Projects Solution · Reg. No. AS0483025-P</span><span>AI output is assistive. Approved quantities require professional review.</span></div>
+    <div><div class="mark"><img src="assets/img/r3plex-logo-96.webp" width="56" height="36" alt="" loading="lazy"><span>R3PLEX Projects Solution</span></div><p style="margin-top:14px;max-width:34ch">Construction and spatial intelligence, built by a practising quantity surveyor in Penang, Malaysia.</p></div>
+    <div><h2>Ecosystem</h2><ul role="list"><li><a href="./" aria-current="page">R3PLEX</a></li><li><a href="https://r3plex-projects-solution.github.io/r3qbot-site/">R3QBOT</a></li><li><span class="soon">Homiejee 合米居, website in preparation</span></li></ul></div>
+    <div><h2>Company</h2><ul role="list"><li><a href="#approach">Approach</a></li><li><a href="#research">Research</a></li><li><a href="#partner">Contact</a></li></ul></div>
+    <div><h2>Contact</h2><ul role="list"><li><a href="mailto:ryanong.r3plex@gmail.com">ryanong.r3plex@gmail.com</a></li><li><span class="soon">Penang, Malaysia</span></li></ul></div>
+    <p class="base"><span><span class="ring" aria-hidden="true"></span>Part of the R3PLEX ecosystem</span><span>© 2026 R3PLEX Projects Solution · AS0483025-P</span></p>
   </div>
 </footer>
-<script src="assets/js/r3-core.js" defer></script>
+<script src="assets/js/eco.js" defer></script>
+<script src="assets/js/twin.js" defer></script>
+<script>
+{const rooms=document.querySelectorAll('.demo .rm');
+const sel=r=>{const d=r.dataset.r.split('|');const a=(parseFloat(d[1])*parseFloat(d[2])).toFixed(2);rooms.forEach(x=>x.setAttribute('aria-pressed',String(x===r)));
+document.getElementById('ro-n').textContent=d[0];document.getElementById('ro-q').textContent=a+' m²';document.getElementById('ro-c').textContent=d[1]+' × '+d[2]+' m';};
+rooms.forEach(r=>{r.addEventListener('click',()=>sel(r));r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(r)}})});}
+</script>
 </body>
 </html>
