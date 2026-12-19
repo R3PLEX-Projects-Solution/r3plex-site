@@ -134,3 +134,29 @@ body{background:var(--eco-paper);color:var(--eco-ink)}
 .partner p{color:#c9d0c8;max-width:48ch}
 .partner .mail{display:inline-block;margin-top:var(--s5);font:600 clamp(1.25rem,2.6vw,1.75rem)/1.2 var(--f-display);color:var(--eco-paper);text-decoration:underline;text-decoration-color:var(--eco-green);text-underline-offset:.25em;overflow-wrap:anywhere}
 .partner .mail:hover{color:var(--eco-green)}
+
+/* Hero 3D wireframe, restored from the pre-Rev.03 homepage (founder request, 19 Dec 2026) */
+.hero-visual{position:relative;aspect-ratio:1/.92;min-height:340px;width:100%;max-width:600px;margin-inline:auto}
+.hero-visual svg.wire{width:100%;height:100%;overflow:visible}
+.wire .grid-l{stroke:rgba(107,249,5,.12);stroke-width:1}
+.wire .col{stroke:rgba(205,255,170,.55);stroke-width:1.4}
+.wire .beam{stroke:rgba(107,249,5,.65);stroke-width:1.2}
+.wire .beam-i{stroke:rgba(107,249,5,.22);stroke-width:.8}
+.wire .slab{fill:rgba(107,249,5,.035);stroke:none}
+.wire .roof{stroke:#6BF905;stroke-width:2;filter:drop-shadow(0 0 6px rgba(107,249,5,.8))}
+.wire .crane{stroke:rgba(230,255,210,.38);stroke-width:1}
+.wire .hilite{fill:rgba(107,249,5,.16);stroke:#6BF905;stroke-width:1.8;filter:drop-shadow(0 0 10px rgba(107,249,5,.7))}
+.wire .scan{fill:url(#scanGrad);stroke:rgba(107,249,5,.9);stroke-width:1.2;animation:hv-scan 7s var(--ease) infinite}
+.wire .vtx{fill:#050705;stroke:#6BF905;stroke-width:1.5}
+.wire .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:hv-draw 1.6s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes hv-draw{to{stroke-dashoffset:0}}
+@keyframes hv-scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(var(--scanY));opacity:0}}
+.hv-card{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(8,12,8,.86);border:1px solid rgba(107,249,5,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.78rem;line-height:1.35;color:#dfe6de;box-shadow:0 10px 30px rgba(0,0,0,.45);animation:hv-float 6s ease-in-out infinite}
+.hv-card b{display:block;color:#fff;font-size:.84rem}
+.hv-card .dot{flex:none;width:8px;height:8px;border-radius:50%;background:#6BF905;box-shadow:0 0 0 5px rgba(107,249,5,.14),0 0 12px #6BF905}
+.hv-card.c1{left:0;top:66%}
+.hv-card.c2{right:0;top:6%;animation-delay:-2s}
+.hv-card.c3{right:2%;bottom:2%;animation-delay:-4s}
+.hv-card .pill{padding:3px 8px;border-radius:999px;background:rgba(107,249,5,.14);color:#6BF905;font-weight:700;font-size:.68rem;letter-spacing:.06em}
+@keyframes hv-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.wire .draw{animation:none;stroke-dashoffset:0}.wire .scan{display:none}.hv-card{animation:none}}
