@@ -160,3 +160,7 @@ body{background:var(--eco-paper);color:var(--eco-ink)}
 .hv-card .pill{padding:3px 8px;border-radius:999px;background:rgba(107,249,5,.14);color:#6BF905;font-weight:700;font-size:.68rem;letter-spacing:.06em}
 @keyframes hv-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){.wire .draw{animation:none;stroke-dashoffset:0}.wire .scan{display:none}.hv-card{animation:none}}
+
+/* Larger R3PLEX logo in the header (founder request, 19 Dec 2026) */
+.eco-bar .eco-brand img{height:44px}
+@media (min-width:700px){.eco-bar .eco-brand img{height:54px}}
