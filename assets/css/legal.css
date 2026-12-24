@@ -1,0 +1,10 @@
+/* Privacy notice: plain reading layout on the light surface. */
+.legal{background:var(--eco-white);color:var(--eco-ink);padding:clamp(48px,7vw,88px) 0;--focus:var(--eco-green-ink)}
+.legal article{max-width:68ch}
+.legal article+article{margin-top:var(--s8);padding-top:var(--s7);border-top:1px solid var(--eco-line-l)}
+.legal h1,.legal .lang{font-size:var(--t-h2)}
+.legal h2:not(.lang){font-size:var(--t-h3);margin-top:var(--s7)}
+.legal h3{font-size:var(--t-lead);margin-top:var(--s5)}
+.legal p,.legal ul{margin-top:var(--s3);color:#2b3329}
+.legal .meta{color:var(--eco-ink-2);font-size:.9375rem}
+.legal a{color:var(--eco-green-ink);overflow-wrap:anywhere}
