@@ -83,8 +83,9 @@ button{font:inherit;color:inherit}
   .eco-by{display:none}
   .menu-toggle{display:grid}
   html .nav-list:not(.open){display:none}
-  .nav-list{position:absolute;top:var(--bar-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bar-solid);padding:8px var(--gutter) 24px;border-bottom:1px solid var(--bar-line)}
-  .nav-list a{min-height:52px;border-bottom:1px solid var(--bar-line)}
+  /* .eco-bar prefix: must outrank ul[role=list]{padding:0} above, or the menu loses its side spacing. */
+  .eco-bar .nav-list{position:absolute;top:var(--bar-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bar-solid);padding:8px var(--gutter) 24px;border-bottom:1px solid var(--bar-line)}
+  .nav-list a{display:flex;min-height:52px;border-bottom:1px solid var(--bar-line)}
   .nav-list .btn{margin:16px 0 0;justify-content:center;border-bottom:0}
 }
 

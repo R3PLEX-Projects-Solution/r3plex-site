@@ -38,6 +38,8 @@ with sync_playwright() as p:
             btn = page.locator('.menu-toggle')
             btn.click(); page.wait_for_timeout(300)
             check('390 menu opens', btn.get_attribute('aria-expanded') == 'true')
+            edges = page.evaluate("()=>{const x=document.querySelector('.eco-brand').getBoundingClientRect().left;return [...document.querySelectorAll('.nav-list a')].map(e=>e.getBoundingClientRect()).filter(r=>Math.abs(r.left-x)>1||Math.abs(innerWidth-r.right-x)>1).length}")
+            check('390 menu items line up with the logo and page margins', edges == 0, edges)
             page.keyboard.press('Escape'); page.wait_for_timeout(300)
             check('390 menu closes on Escape', btn.get_attribute('aria-expanded') == 'false')
         if width == 1440 and page.locator('[data-plan-demo]').count():
